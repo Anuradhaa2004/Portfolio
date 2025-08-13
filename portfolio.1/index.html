@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anu's Portfolio</title>
+
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Animate.css CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+ 
+<!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Anu's Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+<!-- AOS CSS for animation -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Hero Section -->
+<section id="home" class="hero-section d-flex align-items-center text-white">
+  <div class="container">
+    <div class="row align-items-center text-center text-lg-start">
+
+      <!-- Profile Graphic -->
+      <div class="col-lg-5 mb-5 mb-lg-0">
+        <div class="glow-wrap mx-auto">
+          <img src="collage uniform.jpg" alt="My Profile" class="img-fluid rounded-circle profile-img" />
+        </div>
+      </div>
+
+      <!-- Text + CTA -->
+      <div class="col-lg-7">
+        <h1 class="fw-bold neon-text mb-3 animate__animated animate__fadeInDown">Hi,I'm Anuradha<br> Gupta</h1>
+        <p class="lead mb-4 animate__animated animate__fadeInUp">
+        <span id="typing-text" class="neon-sub-blue"></span></p>
+        Aspiring AI/ML developer passionate about coding, problem-solving, and innovation. 
+         Currently pursuing BCA, focused on mastering machine learning to build smart, impactful solutions. T
+         hrives on challenges and turning ideas into reality through meaningful projects.
+        </p>
+        <!-- Buttons -->
+        <div class="mb-4">
+          <a href="https://docs.google.com/document/d/1bzTF6kIuOucqClEi4ZZx7PxogtNmJzYAQpre4X6CN7k/edit?usp=sharing" target="_blank" class="btn btn-outline-light btn-lg me-3">Resume</a>
+          <a href="#contact" class="btn btn-success btn-lg">Contact</a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/anuradha-gupta-66732632b/" target="_blank"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/Anuradhaa2004" target="_blank"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Typed.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+  var typed = new Typed('#typing-text', {
+    strings: ["BCA AI/ML", "Web Develop.", "Python"],
+    typeSpeed: 60,
+    backSpeed: 30,
+    backDelay: 1000,
+    loop: true
+  });
+</script>
+
+<!-- About Me Section -->
+<section id="about" class="about-section py-5">
+  <div class="container fade-in-section">
+    <h2 class="mb-5 text-center about-title">Who I Am</h2>
+
+    <div class="row align-items-start">
+      
+      <!-- Paragraph Box (Left Side) -->
+      <div class="col-md-7 mb-4">
+        <div class="about-box">
+          <p class="about-text">
+            My journey into tech started with a deep curiosity about intelligent systems and how technology can solve real-world problems. As I progressed in my BCA studies, I built a strong foundation in web development using HTML, CSS, JavaScript, and Python. Over time, I became passionate about artificial intelligence and machine learning, exploring how data and algorithms can drive smart decision-making.
+            <br>
+            I enjoy working on hands-on projects that challenge my problem-solving skills — from building interactive web interfaces to experimenting with AI models. I stay actively engaged with new tools and technologies, believing that continuous learning is key in a fast-evolving field like tech. My approach is creative, analytical, and focused on building solutions that are both practical and impactful.
+            <br>
+            My goal is to grow into a full-stack AI engineer and contribute to meaningful projects that blend innovation and intelligence. I'm especially excited about opportunities in MNCs, where I can collaborate with diverse teams, keep learning, and make a real difference through technology.
+        </div>
+      </div>
+
+      <!-- Quick Facts (Right Side, Vertical) -->
+      <div class="col-md-5">
+        <div class="fact-box mb-4">
+          <h3 class="fact-title">Current Focus</h3>
+          <p class="fact-text">AI/ML, Web Development</p>
+        </div>
+        <div class="fact-box mb-4">
+          <h3 class="fact-title">Tools & Tech</h3>
+          <p class="fact-text">Python, HTML, CSS, JavaScript, Bootstrap</p>
+        </div>
+        <div class="fact-box mb-4">
+          <h3 class="fact-title">Goal</h3>
+          <p class="fact-text">Get hired by an MNC, grow as a full-stack AI engineer</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Skills section-->
+<section id="skills" class="skills-section py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5 neon-green-text animate__animated animate__fadeInDown">Technical Expertise</h2>
+
+    <div class="row g-4">
+
+      <!-- Programming Languages -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 h-100 animate__animated animate__zoomIn">
+          <h5 class="fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>Programming Languages</h5>
+          <div class="skill-tags">
+            <span class="badge neon-green-badge" onclick="showSkillLevel('Python', 90)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="icon"> Python</span>
+            <span class="badge neon-green-badge" onclick="showSkillLevel('C++', 80)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="icon"> C++</span>
+            <span class="badge neon-green-badge" onclick="showSkillLevel('HTML', 95)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="icon"> HTML</span>
+            <span class="badge neon-green-badge" onclick="showSkillLevel('CSS', 90)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="icon"> CSS</span>
+            <span class="badge neon-green-badge" onclick="showSkillLevel('JavaScript', 70)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="icon"> JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engineering Concepts -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 h-100 animate__animated animate__zoomIn">
+          <h5 class="fw-bold mb-3"><i class="bi bi-cpu me-2"></i>Engineering Concepts</h5>
+          <div class="skill-tags">
+            <span class="badge neon-green-badge">Data Structures</span>
+            <span class="badge neon-green-badge">OOPs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & Technologies -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 h-100 animate__animated animate__zoomIn">
+          <h5 class="fw-bold mb-3"><i class="bi bi-tools me-2"></i>Tools & Technologies</h5>
+          <div class="skill-tags">
+            <span class="badge neon-green-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="icon"> Git</span>
+            <span class="badge neon-green-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="icon"> GitHub</span>
+            <span class="badge neon-green-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="icon"> MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frontend Development -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 h-100 animate__animated animate__zoomIn">
+          <h5 class="fw-bold mb-3"><i class="bi bi-window me-2"></i>Frontend Development</h5>
+          <div class="skill-tags">
+            <span class="badge neon-green-badge">HTML</span>
+            <span class="badge neon-green-badge">CSS</span>
+            <span class="badge neon-green-badge">JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Contact Me-->
+<section id="contact" class="py-5 bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 connect-card p-4 shadow rounded-4">
+        <div class="text-center mb-4">
+          <h2 class="neon-green-text">Let's Connect</h2>
+          <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+        </div>
+        <div class="row">
+          <div class="col-md-6">
+            <p class="info-label fw-bold">Email</p>
+           <p class="info-value">
+           <i class="bi bi-envelope text-success me-2"></i>
+            <a href="mailto:anuradhagupta1829@gmail.com" class="text-decoration-none text-dark">anuradhagupta1829@gmail.com</a>
+             </p>
+           <p class="info-label fw-bold">Location</p>
+            <p class="info-value"><i class="bi bi-geo-alt text-success me-2"></i>Satna, Madhya Pradesh</p>
+          </div>
+          <div class="col-md-6 social-links">
+            <p class="info-label fw-bold">Follow Me</p>
+            <a href="https://www.linkedin.com/in/anuradha-gupta-66732632b/" target="_blank" class="btn btn-outline-success me-2 mb-2">
+              <i class="bi bi-linkedin me-1"></i> LinkedIn
+            </a>
+            <a href="https://github.com/Anuradhaa2004" target="_blank" class="btn btn-outline-success mb-2">
+              <i class="bi bi-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--Footer-->
+<!-- Footer Section -->
+<footer class="footer-section py-4 mt-5 border-top">
+  <div class="container text-center">
+
+    <!-- Footer Quick Links -->
+    <div class="footer-links mb-3">
+      <a href="#home" class="footer-link">Home</a>
+      <span class="mx-2 text-muted">|</span>
+      <a href="#about" class="footer-link">About</a>
+      <span class="mx-2 text-muted">|</span>
+      <a href="#projects" class="footer-link">Projects</a>
+      <span class="mx-2 text-muted">|</span>
+      <a href="#contact" class="footer-link">Contact</a>
+    </div>
+
+    <!-- Footer Social Links -->
+    <div class="footer-social mb-3">
+      <a href="https://www.linkedin.com/in/anuradha-gupta-66732632b/" target="_blank" class="social-icon-link me-3">
+        <i class="bi bi-linkedin"></i>
+      </a>
+      <a href="https://github.com/Anuradhaa2004" target="_blank" class="social-icon-link">
+        <i class="bi bi-github"></i>
+      </a>
+    </div>
+
+    <!-- Footer Text -->
+    <p class="footer-text mb-0">&copy; 2025 Anuradha Gupta. All rights reserved.</p>
+    
+  </div>
+</footer>
+
+<!-- Bootstrap Bundle JS (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
